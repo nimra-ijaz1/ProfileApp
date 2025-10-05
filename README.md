@@ -133,6 +133,3 @@ Each user object includes:
 
 This project is licensed under the **MIT License** — feel free to use, modify, and share.
 
----
-
-> 🌟 *"Made with Flutter, love, and a dash of pastel magic!"* 💙
